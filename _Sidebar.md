@@ -5,6 +5,6 @@
     * [Part II](https://github.com/bdruesedow/kubernetes-workshop/wiki/Hands-On---Part-II)
     * [Part III](https://github.com/bdruesedow/kubernetes-workshop/wiki/Hands-On---Part-III)
     * [Part IV](https://github.com/bdruesedow/kubernetes-workshop/wiki/Hands-On---Part-IV)
-    * [Part V (optional)](https://github.com/bdruesedow/kubernetes-workshop/wiki/Hands-On---Part-V)
+    * [Part V (optional)](https://github.com/bdruesedow/kubernetes-workshop/wiki/Hands-On---Part-V-(optional))
   * [Troubleshooting](https://github.com/bdruesedow/kubernetes-workshop/wiki/Troubleshooting)
 
