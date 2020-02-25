@@ -33,14 +33,16 @@ For example:
     docker logs -f greeting-service
     ```
 
-7. Deploy helloworld-service:
+7. Create a Dockerfile for helloworld-service and build docker image.
+
+8. Run helloworld-service:
 
     ```
     docker run --name helloworld-service --net <network-name> -d -p 8081:8080 helloworld-service:latest
     docker logs -f helloworld-service
     ```
 
-8. Test the services:
+9. Test the services:
 
     ```
     curl localhost:8080/greeting?name=World
@@ -49,7 +51,7 @@ For example:
     curl localhost:8081/hello
     ```
 
-8. Stop and delete container:
+10. Stop and delete container:
 
     ```
     docker stop greeting-service mysqldb
