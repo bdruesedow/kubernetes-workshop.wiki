@@ -1,5 +1,13 @@
 ## Troubleshooting:
 
+### Docker Installation:
+
+If Docker Desktop needs a newer version of Windows, try old Docker Desktop versions [here](https://docs.docker.com/docker-for-windows/release-notes/).
+
+Docker Desktop needs Windows 10 Pro or Enterprise with Hyper-V enabled. ([Hyper-V aktivieren](https://docs.microsoft.com/de-de/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings))
+
+### Registry
+
 ![Jenkins Credentials](https://raw.githubusercontent.com/bdruesedow/kubernetes-workshop/master/lecture/images/registry_error.PNG)
 
 Docker daemon has no permission to pull from an insecure registry, that is not configured in `daemon.json`. To fix this, add the registry as insecure regsitry.
