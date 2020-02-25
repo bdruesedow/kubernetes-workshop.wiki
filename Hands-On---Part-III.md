@@ -1,4 +1,4 @@
-## Kubernetes Tutorials:
+## Kubernetes Tutorials (45 min):
 
 Interactive Kubernetes Tutorial: [Kubernetes.io Basics](https://kubernetes.io/de/docs/tutorials/kubernetes-basics/)
 
