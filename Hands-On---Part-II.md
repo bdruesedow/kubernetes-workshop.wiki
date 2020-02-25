@@ -1,4 +1,4 @@
-## Deployment with Compose:
+## Deployment with Compose (20 min):
 
 * Run deployment with docker compose:
 
