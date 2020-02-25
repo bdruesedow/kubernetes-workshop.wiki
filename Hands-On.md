@@ -1,4 +1,4 @@
-The Hands-On is seperated into 4 parts total.
+The Hands-On is seperated into 5 parts total.
 
 Part I: Deployment with Docker (45 min)
 
