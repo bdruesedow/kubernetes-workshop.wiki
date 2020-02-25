@@ -1,0 +1,57 @@
+## Deployment to Kubernetes with Helm:
+
+a) First release:
+
+1. Deploy the local docker registry:
+
+    ```
+    cd environment/registry
+    docker-compose up -d
+    curl localhost:5000/v2/_catalog
+    ```
+
+2. Push the images into the local registry:
+
+    ```
+    docker tag greeting-service:latest localhost:5000/greeting-service:latest
+    docker push localhost:5000/greeting-service:latest
+    ```
+
+    Repeat for the helloworld-service.
+
+3. Release Helm Chart:
+
+    ```
+    cd helm/demo
+    helm install <release-name> <path-to-chart>
+    ```
+
+4. Look into the cluster:
+
+    Run `k9s`
+
+    or use `kubectl` commands:
+
+    ```
+    kuebctl get deployments
+    kubectl get pods
+    kubectl get services
+
+    kubectl logs -f <pod>
+    kubectl describe <ressource>
+    ```
+
+
+b) Update the release:
+
+1. Create new templates directory under `templates/`
+2. Create a deployment.yaml, and service.yaml for the helloworld-service.
+3. Update `values.yaml` to work with your new templates.
+4. Validate the helm chart with `helm lint`
+5. Rollout a release (`helm upgrade <release-name> <path-to-chart>`)
+6. Forward the ports of your services
+7. Check the outputs of:
+    * `localhost:<forwarded-port-of-greeting-service>/greeting?name=World`
+    * `localhost:<forwarded-port-of-greeting-service>/getGreetings`
+    * `localhost:<forwarded-port-of-helloworld-service>/hello`
+
