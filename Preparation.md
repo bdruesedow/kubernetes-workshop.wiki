@@ -12,7 +12,7 @@ When you have problems installing Docker, take a look into the [troubleshooting]
 
 **Option 2:** use Minikube: [How to install minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
 
-##### Ressource settings:
+#### Ressource settings:
 
 ![Docker Settings Advanced](https://raw.githubusercontent.com/bdruesedow/kubernetes-workshop/master/lecture/images/ressources.PNG)
 
