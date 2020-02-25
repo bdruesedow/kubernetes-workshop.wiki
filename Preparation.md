@@ -1,9 +1,10 @@
 #### Install Docker:
 
 [How to install Docker on Windows](https://www.docker.com/products/docker-desktop)
+
+When you have problems installing Docker, take a look into the [troubleshooting](https://github.com/bdruesedow/kubernetes-workshop/wiki/Troubleshooting).
+
 #### Install local Kubernetes Cluster
-
-
 
 **Option 1 (recommended):** with Docker-for-Windows
 
