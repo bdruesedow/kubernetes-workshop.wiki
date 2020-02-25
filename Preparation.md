@@ -28,3 +28,5 @@ When asked, grant access to your filesystem:
 #### Install `kubectl`: [How to install kubectl on Windows](https://kubernetes.io/de/docs/tasks/tools/install-kubectl/#installation-auf-windows-mit-chocolatey-oder-scoop)
 
 #### Install Kubernetes Helm: [How to Setup Kubernetes Helm](https://helm.sh/docs/intro/install/)
+
+#### Optional: K9s (Command Line Tool providing a cluster overview): [k9s GitHub](https://github.com/derailed/k9s)
