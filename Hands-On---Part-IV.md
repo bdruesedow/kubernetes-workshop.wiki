@@ -1,4 +1,4 @@
-## Deployment to Kubernetes with Helm:
+## Deployment to Kubernetes with Helm (90 min):
 
 a) First release:
 
