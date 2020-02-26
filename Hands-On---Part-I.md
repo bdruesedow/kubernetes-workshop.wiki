@@ -33,25 +33,33 @@ For example:
     docker logs -f greeting-service
     ```
 
-7. Create a Dockerfile for helloworld-service and build docker image.
+6. Test the services:
 
-8. Run helloworld-service:
+    ```
+    curl localhost:8080/greeting?name=World
+    curl localhost:8080/getGreetings
+    ```
+
+b) helloworld-service
+
+1. Build helloworld-service with gradlew
+
+2. Create a Dockerfile for helloworld-service and build docker image.
+
+3. Deploy the container:
 
     ```
     docker run --name helloworld-service --net <network-name> -d -p 8081:8080 helloworld-service:latest
     docker logs -f helloworld-service
     ```
 
-9. Test the services:
+4. Test the service:
 
     ```
-    curl localhost:8080/greeting?name=World
-    curl localhost:8080/getGreetings
-
     curl localhost:8081/hello
     ```
 
-10. Stop and delete container:
+c. Stop and delete containers:
 
     ```
     docker stop greeting-service mysqldb
