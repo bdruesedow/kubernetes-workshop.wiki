@@ -61,7 +61,7 @@ b) helloworld-service
 
 c) Stop and delete containers:
 
-    ```
-    docker stop greeting-service mysqldb
-    docker rm greeting-service mysqldb
-    ```
+```
+docker stop greeting-service mysqldb
+docker rm greeting-service mysqldb
+```
