@@ -20,6 +20,12 @@ When you have problems installing Docker, take a look into the [troubleshooting]
 
 ![Docker Settings Daemon](https://raw.githubusercontent.com/bdruesedow/kubernetes-workshop/master/lecture/images/daemon.PNG)
 
+Since there was an update for Docker Desktop, the location of some settings may differ from these pictures.
+
+(Docker Daemon Settings for example can now be found at "Docker Engine")
+
+Docker Daemon Settings can also be found in `.docker/daemon.json`
+
 When asked, grant access to your filesystem:
 
 ![Docker grant Access](https://raw.githubusercontent.com/bdruesedow/kubernetes-workshop/master/lecture/images/access.PNG)
