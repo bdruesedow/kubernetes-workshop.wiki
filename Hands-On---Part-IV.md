@@ -33,14 +33,7 @@ a) First release:
     helm install <release-name> <path-to-chart>
     ```
 
-5. Expose greeting-service pod.
-
-    ```
-    kubectl port-forward 8080:8080 <pod-name>
-    ```
-
-
-6. Look into the cluster:
+5. Look into the cluster:
 
     Run `k9s`
 
@@ -54,6 +47,14 @@ a) First release:
     kubectl logs -f <pod>
     kubectl describe <ressource>
     ```
+
+6. Expose greeting-service pod.
+
+    ```
+    kubectl port-forward 8080:8080 <pod-name>
+    ```
+7. Test the application.
+
 
 
 b) Update the release:
