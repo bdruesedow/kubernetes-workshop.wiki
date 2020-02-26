@@ -51,7 +51,7 @@ a) First release:
 6. Expose greeting-service pod.
 
     ```
-    kubectl port-forward 8080:8080 <pod-name>
+    kubectl port-forward <pod-name> 8080:8080
     ```
 7. Test the application.
 
