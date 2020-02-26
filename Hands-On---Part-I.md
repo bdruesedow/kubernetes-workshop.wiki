@@ -59,7 +59,7 @@ b) helloworld-service
     curl localhost:8081/hello
     ```
 
-c. Stop and delete containers:
+c) Stop and delete containers:
 
     ```
     docker stop greeting-service mysqldb
