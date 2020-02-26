@@ -19,14 +19,21 @@ a) First release:
 
     Repeat for the helloworld-service.
 
-3. Release Helm Chart:
+3. Apply database secrets into cluster:
+
+    ```
+    cd helm/demo
+    kubectl apply -f secrets.yaml
+    ```
+
+4. Release Helm Chart:
 
     ```
     cd helm/demo
     helm install <release-name> <path-to-chart>
     ```
 
-4. Look into the cluster:
+5. Look into the cluster:
 
     Run `k9s`
 
