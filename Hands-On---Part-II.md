@@ -19,3 +19,5 @@ curl localhost:8080/getGreetings
 ```
 docker-compose down
 ```
+
+4. Edit `docker-compose.yaml` to deploy the helloworld-service.
