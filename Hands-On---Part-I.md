@@ -3,6 +3,11 @@
 a) greeting-service:
 
 1. Build greeting-service with gradlew
+
+```
+./gradlew.bat bootJar
+```
+
 2. Build Dockerimage for greeting-service
 
     ```
