@@ -18,6 +18,8 @@
 
 `docker logs -f <container>` - shows logs from container
 
+`docker inspect <resource>` - show information about docker resource
+
 `docker stop <container>` - stops the container
 
 `docker start <container>` - starts the container with all previous configuration
