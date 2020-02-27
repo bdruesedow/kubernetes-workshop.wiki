@@ -23,3 +23,27 @@
 `docker rm <container>` - removes container completely
 
 `docker rmi <imagename>` - removes image
+
+# Kubernetes
+
+`kubectl get <resource>` - show specified K8s resource (pods, service, deployment, secrets...)
+
+`kubectl describe <resource>` - show configuration and information of k8s resource
+
+`kubectl logs -f <pod>` - show logs from pod
+
+`kubectl apply -f <yaml-file>` - apply a k8s configuration (create a k8s resource)
+
+# Helm 
+
+`helm create <chart-name>` - create a new helm chart
+
+`helm lint`- check chart syntax
+
+`helm install <release-name> <path-to-chart>`- install a helm release
+
+`helm upgrade -i <release-name> <path-to-chart>` - update/install a helm release
+
+`helm list` - show all releases
+
+`helm delete <release-name>` - delete the helm release
