@@ -7,6 +7,8 @@
 
 `docker network ls` - shows all docker networks
 
+`docker network create <network-name>` - create network for docker containers
+
 `docker build -t <image-tag>:<version> -f <path-to-file> <path-to-working-folder>` - builds a docker image
 
 `docker run --name <name> --net <network-name> -d -p <outter-port>:<inner-port> <image-tag>:<version>` - runs a container
