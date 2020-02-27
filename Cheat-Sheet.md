@@ -34,6 +34,8 @@
 
 `kubectl apply -f <yaml-file>` - apply a k8s configuration (create a k8s resource)
 
+`kubectl port-forward <pod> <outer-port>:<inner-port>` - expose port to host
+
 # Helm 
 
 `helm create <chart-name>` - create a new helm chart
