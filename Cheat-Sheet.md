@@ -1,6 +1,5 @@
 # Docker
 
-
 `docker ps` - shows all running container
 
 `docker images` - shows all docker images
@@ -39,6 +38,8 @@
 `kubectl apply -f <yaml-file>` - apply a k8s configuration (create a k8s resource)
 
 `kubectl port-forward <pod> <outer-port>:<inner-port>` - expose port to host
+
+`kubectl scale --replicas=3 pod`
 
 # Helm 
 
