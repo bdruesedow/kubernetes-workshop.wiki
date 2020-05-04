@@ -50,8 +50,13 @@ a) First release:
 4. Release Helm Chart:
 
     ```
-    cd helm/demo
     helm install <release-name> <path-to-chart>
+    ```
+    
+    For example:
+    ```
+    cd helm/demo
+    helm install my-demo-release .
     ```
 
    Naming Conventions: https://helm.sh/docs/chart_best_practices/conventions/#chart-names  
