@@ -54,7 +54,7 @@ a) First release:
     helm install <release-name> <path-to-chart>
     ```
 
-   Note: Use lower case release-name.    
+   Naming Conventions: https://helm.sh/docs/chart_best_practices/conventions/#chart-names  
 
 5. Look into the cluster:
 
