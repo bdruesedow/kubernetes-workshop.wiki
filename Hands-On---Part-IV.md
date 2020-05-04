@@ -54,6 +54,8 @@ a) First release:
     helm install <release-name> <path-to-chart>
     ```
 
+   Note: Use lower case release-name.    
+
 5. Look into the cluster:
 
     Run `k9s`
