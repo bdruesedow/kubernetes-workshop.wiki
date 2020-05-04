@@ -27,6 +27,10 @@ or directly the `daemon.json` file:
 }                                           
 ```
 
+### Kubectl can't pull image from local image registry
+
+In your values.yaml file, try to use `pullPolicy: Never`
+
 ### Kubernetes/Docker keeps crashing when releasing a helm chart:
 
 Probably the cluster does not have enough resources available.
