@@ -10,11 +10,22 @@ a) First release:
     curl localhost:5000/v2/_catalog
     ```
 
-2. Push the images into the local registry:
+2. Build and Push the images into the local registry:
 
     ```
+    cd greeting-service/
+    ./gradlew bootJar
+    docker build -t greeting-service:latest -f docker/dockerfile-app .
+
+    cd helloworld-service/
+    ./gradlew bootJar
+    docker build -t helloworld-service:latest -f docker/helloworld-service .
+
     docker tag greeting-service:latest localhost:5000/greeting-service:latest
     docker push localhost:5000/greeting-service:latest
+
+    docker tag helloworld-service:latest localhost:5000/helloworld-service:latest
+    docker push localhost:5000/helloworld-service:latest
     ```
 
     Repeat for the helloworld-service.
