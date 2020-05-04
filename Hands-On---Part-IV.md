@@ -45,7 +45,7 @@ a) First release:
     kubectl apply -f secrets.yaml
     ```
 
-4. Edit your `values.yaml` and fill your registry ip for `greetingservice.image.repository`.
+4. Edit your `values.yaml` and fill your registry ip for `greetingservice.image.repository` and `helloworld.image.repository`.
 
 4. Release Helm Chart:
 
