@@ -19,7 +19,7 @@ a) First release:
 
     cd helloworld-service/
     ./gradlew bootJar
-    docker build -t helloworld-service:latest -f docker/helloworld-service .
+    docker build -t helloworld-service:latest -f docker/dockerfile-app .
 
     docker tag greeting-service:latest localhost:5000/greeting-service:latest
     docker push localhost:5000/greeting-service:latest
