@@ -27,8 +27,16 @@ a) First release:
     docker tag helloworld-service:latest localhost:5000/helloworld-service:latest
     docker push localhost:5000/helloworld-service:latest
     ```
+    
+    Alternative:
+    
+    ```
+    cat ~/TOKEN.txt | docker login docker.pkg.github.com -u USERNAME --password-stdin
 
-    Repeat for the helloworld-service.
+    docker pull docker.pkg.github.com/bdruesedow/kubernetes-workshop/greeting-service
+    docker tag docker.pkg.github.com/bdruesedow/kubernetes-workshop/greeting-service localhost:5000/greeting-service:latest
+    docker push localhost:5000/greeting-service:latest
+    ```
 
 3. Apply database secrets into cluster:
 
